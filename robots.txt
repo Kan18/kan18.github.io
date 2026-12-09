@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kan18.github.io/tbstuff/tournaments/sitemap-mini.xml
+Sitemap: https://kan18.github.io/tbstuff/tournaments/sitemap.xml

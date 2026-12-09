@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="CNpWqxAAkmswUKkLBD4EyCJyF_xivjd2ne_-my1stWY">
+<title>Kan181</title>
+<meta name="description" content="Projects and web apps by Kan181, including the Tower Battles Tournament Archive and Tower Battles community utilities.">
+<link rel="canonical" href="https://kan18.github.io/">
+<meta property="og:site_name" content="Kan181">
+<meta property="og:title" content="Kan181">
+<meta property="og:description" content="Projects and web apps by Kan181, including the Tower Battles Tournament Archive and Tower Battles community utilities.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kan18.github.io/">
+<link rel="icon" type="image/png" sizes="240x240" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kan181","url":"https://kan18.github.io/"}</script>
+<style>
+  :root {
+    --page: #f9f9f7;
+    --surface: #fcfcfb;
+    --surface-2: #f0efec;
+    --ink: #0b0b0b;
+    --ink-2: #52514e;
+    --muted: #898781;
+    --hairline: #e1e0d9;
+    --accent-ink: #1c5cab;
+    --accent-wash: rgba(42, 120, 214, 0.1);
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0d0d0d;
+      --surface: #1a1a19;
+      --surface-2: #262624;
+      --ink: #ffffff;
+      --ink-2: #c3c2b7;
+      --muted: #898781;
+      --hairline: #2c2c2a;
+      --accent-ink: #86b6ef;
+      --accent-wash: rgba(57, 135, 229, 0.16);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--page);
+    color: var(--ink);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+  }
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .card h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    line-height: 1.3;
+  }
+  .card p {
+    margin: 0 0 12px;
+    color: var(--ink-2);
+    font-size: 14px;
+  }
+  a { color: var(--accent-ink); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--accent-wash);
+    color: var(--accent-ink);
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+  .chip:hover { text-decoration: none; filter: brightness(1.08); }
+  .links-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .links-list li {
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="cards">
+    <article class="card">
+      <h2><a href="https://kan18.github.io/tbstuff/tournaments/">Tower Battles Tournament Archive →</a></h2>
+      <p>Brackets, results, player histories, and finals footage from Tower Battles tournaments (2018–present).</p>
+      <div class="chips">
+        <a class="chip" href="https://kan18.github.io/tbstuff/tournaments/rankings/">Rankings</a>
+        <a class="chip" href="https://kan18.github.io/tbstuff/tournaments/events/">Tournaments</a>
+        <a class="chip" href="https://kan18.github.io/tbstuff/tournaments/players/">Players</a>
+        <a class="chip" href="https://kan18.github.io/tbstuff/tournaments/videos/">Videos</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2>Tower Battles Utilities</h2>
+      <ul class="links-list">
+        <li><a href="https://kan18.github.io/tbstuff/farmer/">Farm Optimizer</a></li>
+      </ul>
+    </article>
+  </div>
+</main>
+</body>
+</html>
